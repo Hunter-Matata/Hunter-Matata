@@ -70,28 +70,28 @@
 <!--START_SECTION:waka-->
 ```text
 GitHub:
-Contributions 2026       7692
+Contributions 2026       7696
 Current streak           0 days
 Longest streak           63 days
 Public repos             4
-Private repos            90
+Private repos            92
 
 
-Total this week   29 hrs 41 mins
+Total this week   28 hrs 55 mins
 
 Languages:
-TypeScript               17 hrs 32 mins   █████████████░░░░░░░░░░░░   55.37 %
-Markdown                 4 hrs 37 mins    ███░░░░░░░░░░░░░░░░░░░░░░   14.60 %
-CSS                      3 hrs 1 min      ██░░░░░░░░░░░░░░░░░░░░░░░   9.53 %
-Other                    2 hrs            █░░░░░░░░░░░░░░░░░░░░░░░░   6.34 %
-JavaScript               1 hr 24 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   4.43 %
+TypeScript               15 hrs 22 mins   ████████████░░░░░░░░░░░░░   49.23 %
+Markdown                 4 hrs 51 mins    ███░░░░░░░░░░░░░░░░░░░░░░   15.55 %
+CSS                      2 hrs 35 mins    ██░░░░░░░░░░░░░░░░░░░░░░░   8.32 %
+Other                    2 hrs 18 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   7.40 %
+JavaScript               1 hr 18 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   4.20 %
 
 Editors:
-Visual Studio Code       31 hrs 42 mins   █████████████████████████   100.00 %
+Visual Studio Code       31 hrs 14 mins   █████████████████████████   100.00 %
 
 OS:
-Mac                      31 hrs 41 mins   █████████████████████████   100.00 %
+Mac                      31 hrs 14 mins   █████████████████████████   100.00 %
 ```
 
-*Last updated: 16/12/2026 00:10:22 UTC*
+*Last updated: 17/12/2026 00:07:59 UTC*
 <!--END_SECTION:waka-->
