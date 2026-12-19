@@ -77,21 +77,21 @@ Public repos             4
 Private repos            92
 
 
-Total this week   26 hrs 5 mins
+Total this week   32 hrs 23 mins
 
 Languages:
-TypeScript               12 hrs 25 mins   █████████░░░░░░░░░░░░░░░░   39.38 %
-Other                    5 hrs 27 mins    ████░░░░░░░░░░░░░░░░░░░░░   17.31 %
-Markdown                 4 hrs 28 mins    ███░░░░░░░░░░░░░░░░░░░░░░   14.20 %
-CSS                      2 hrs 35 mins    ██░░░░░░░░░░░░░░░░░░░░░░░   8.19 %
-JavaScript               1 hr 21 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   4.31 %
+TypeScript               13 hrs 1 min     ████████░░░░░░░░░░░░░░░░░   33.57 %
+Other                    6 hrs 24 mins    ████░░░░░░░░░░░░░░░░░░░░░   16.53 %
+Markdown                 5 hrs 18 mins    ███░░░░░░░░░░░░░░░░░░░░░░   13.67 %
+Python                   3 hrs 7 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   8.04 %
+CSS                      3 hrs 5 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   7.99 %
 
 Editors:
-Visual Studio Code       31 hrs 34 mins   █████████████████████████   100.00 %
+Visual Studio Code       38 hrs 49 mins   █████████████████████████   100.00 %
 
 OS:
-Mac                      31 hrs 33 mins   █████████████████████████   100.00 %
+Mac                      38 hrs 48 mins   █████████████████████████   100.00 %
 ```
 
-*Last updated: 18/12/2026 00:08:53 UTC*
+*Last updated: 19/12/2026 00:07:54 UTC*
 <!--END_SECTION:waka-->
