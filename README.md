@@ -77,21 +77,21 @@ Public repos             4
 Private repos            92
 
 
-Total this week   20 hrs 11 mins
+Total this week   13 hrs 4 mins
 
 Languages:
-TypeScript               7 hrs 40 mins    ███████░░░░░░░░░░░░░░░░░░   29.32 %
-Other                    5 hrs 58 mins    █████░░░░░░░░░░░░░░░░░░░░   22.82 %
-Python                   3 hrs 5 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   11.79 %
-Markdown                 2 hrs 10 mins    ██░░░░░░░░░░░░░░░░░░░░░░░   8.30 %
-Unity3D Asset            1 hr 53 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   7.23 %
+Other                    5 hrs 36 mins    ███████░░░░░░░░░░░░░░░░░░   30.00 %
+Python                   3 hrs 5 mins     ████░░░░░░░░░░░░░░░░░░░░░   16.53 %
+TypeScript               2 hrs 34 mins    ███░░░░░░░░░░░░░░░░░░░░░░   13.75 %
+Unity3D Asset            1 hr 53 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   10.14 %
+C#                       1 hr 30 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   8.11 %
 
 Editors:
-Visual Studio Code       26 hrs 10 mins   █████████████████████████   100.00 %
+Visual Studio Code       18 hrs 40 mins   █████████████████████████   100.00 %
 
 OS:
-Mac                      26 hrs 10 mins   █████████████████████████   100.00 %
+Mac                      18 hrs 40 mins   █████████████████████████   100.00 %
 ```
 
-*Last updated: 22/12/2026 00:08:50 UTC*
+*Last updated: 23/12/2026 00:08:24 UTC*
 <!--END_SECTION:waka-->
