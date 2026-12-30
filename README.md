@@ -80,14 +80,11 @@ Private repos            93
 Total this week   0 secs
 
 Languages:
-Other                    1 min            █████████████████████████   100.00 %
 
 Editors:
-Visual Studio Code       1 min            █████████████████████████   100.00 %
 
 OS:
-Mac                      1 min            █████████████████████████   100.00 %
 ```
 
-*Last updated: 29/12/2026 00:09:59 UTC*
+*Last updated: 30/12/2026 00:08:31 UTC*
 <!--END_SECTION:waka-->
